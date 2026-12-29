@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://wonjia.cardtaiwan.com/sitemap.xml
+Sitemap: https://jay.cardtaiwan.com/sitemap.xml
