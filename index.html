@@ -273,7 +273,7 @@
   html.drag-scroll body{cursor:grab}
   html.drag-scroll a,html.drag-scroll button,html.drag-scroll .btn,html.drag-scroll label,
   html.drag-scroll input,html.drag-scroll select,html.drag-scroll textarea{cursor:pointer}
-  html.drag-scroll .wall img,html.drag-scroll .craft img{cursor:zoom-in}
+  html.drag-scroll .wall img,html.drag-scroll .craft img,html.drag-scroll #products img,html.drag-scroll #service img{cursor:zoom-in}
   html.drag-scroll #lightbox{cursor:zoom-out}
   /* 拖曳中：游標變抓住、禁止選取文字與圖片殘影 */
   html.drag-scroll.dragging,html.drag-scroll.dragging *{cursor:grabbing !important;
@@ -439,7 +439,7 @@
   html.share-wait #shareScreen .ss-logo,
   html.share-wait #shareScreen .ss-tip,
   html.share-wait #shareScreen .ss-bar{visibility:hidden}
-  #case img,#ach img{cursor:zoom-in}
+  #case img,#ach img,#products img,#service img{cursor:zoom-in}
   </style>
 <script>
 /* 分享模式：在畫面繪製前就決定，避免先閃過一頁式網站再隱藏 */
@@ -622,7 +622,7 @@
   </style>
   <section id="service">
   <div class="sec-title">SERVICE｜<em>服務項目</em></div>
-  <div class="sv-grid">
+  <div class="sv-grid" data-album="service">
     <div class="sv-card" data-svc="svc_switch"><img class="sv-img" src="img/prod_2.jpg" alt="開關插座" loading="lazy" decoding="async"><h3>開關插座</h3><p class="sv-desc">代理顧家電氣，四大系列</p><ul class="sv-list"><li>四大系列，面板材質與色彩可選</li><li>常備品 2–4 天出貨，新北五股倉庫</li><li>全品項保固一年</li></ul><a class="sv-cta" href="https://liff.line.me/2011946176-OWaDN0zD?t=1&amp;c=jay&amp;to=svc_switch&amp;u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~%40685lsndf" target="_blank" rel="noopener">LINE 詢問</a></div>
     <div class="sv-card" data-svc="svc_floor"><h3>木地板與磁磚</h3><p class="sv-desc">旺家起家的本業</p><ul class="sv-list"><li>超耐磨木地板、SPC 卡扣地板</li><li>官網列有 11 個地板品牌</li><li>磁磚品牌與款式請洽業務</li></ul><a class="sv-cta" href="https://liff.line.me/2011946176-OWaDN0zD?t=1&amp;c=jay&amp;to=svc_floor&amp;u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~%40685lsndf" target="_blank" rel="noopener">LINE 詢問</a></div>
   </div>
@@ -667,7 +667,7 @@
   <section id="products">
   <div class="sec-title">PRODUCT｜<em>開關插座系列</em></div>
   <p class="pd-sub">代理顧家電氣，四大系列（規格取自官網）</p>
-  <div class="pd-grid"><figure class="pd-card"><img src="img/prod_1.jpg" alt="奢華系列 PC 電鍍金邊" loading="lazy" decoding="async"><figcaption><b>奢華系列</b><span class="pd-en">PC 電鍍金邊</span><p>PC 材質、低調奢華金邊設計，四色可選。內芯色：霧黑、亮白、霧灰、霧金；規格含連體雙插座與一至五開。</p></figcaption></figure><figure class="pd-card"><img src="img/prod_2.jpg" alt="時尚系列 膚感鋁金屬面板" loading="lazy" decoding="async"><figcaption><b>時尚系列</b><span class="pd-en">膚感鋁金屬面板</span><p>霧面平光的膚感金屬面板。外框膚感黑、膚感銀，搭配霧黑、亮白、霧灰、霧金內芯。</p></figcaption></figure><figure class="pd-card"><img src="img/prod_3.jpg" alt="純樸系列 PC 曲面烤漆面板" loading="lazy" decoding="async"><figcaption><b>純樸系列</b><span class="pd-en">PC 曲面烤漆面板</span><p>PC 材質、曲面烤漆的純樸簡約設計，霧黑、亮白、霧灰、霧金四色。</p></figcaption></figure><figure class="pd-card"><img src="img/prod_4.jpg" alt="自然系列 金屬木紋鋁面板" loading="lazy" decoding="async"><figcaption><b>自然系列</b><span class="pd-en">金屬木紋鋁面板</span><p>鋁金屬材質、霧面不沾指紋，自然木紋設計；搭配黑、白、灰、金內芯，多色隨意組合。</p></figcaption></figure></div>
+  <div class="pd-grid" data-album="products"><figure class="pd-card"><img src="img/prod_1.jpg" alt="奢華系列 PC 電鍍金邊" loading="lazy" decoding="async"><figcaption><b>奢華系列</b><span class="pd-en">PC 電鍍金邊</span><p>PC 材質、低調奢華金邊設計，四色可選。內芯色：霧黑、亮白、霧灰、霧金；規格含連體雙插座與一至五開。</p></figcaption></figure><figure class="pd-card"><img src="img/prod_2.jpg" alt="時尚系列 膚感鋁金屬面板" loading="lazy" decoding="async"><figcaption><b>時尚系列</b><span class="pd-en">膚感鋁金屬面板</span><p>霧面平光的膚感金屬面板。外框膚感黑、膚感銀，搭配霧黑、亮白、霧灰、霧金內芯。</p></figcaption></figure><figure class="pd-card"><img src="img/prod_3.jpg" alt="純樸系列 PC 曲面烤漆面板" loading="lazy" decoding="async"><figcaption><b>純樸系列</b><span class="pd-en">PC 曲面烤漆面板</span><p>PC 材質、曲面烤漆的純樸簡約設計，霧黑、亮白、霧灰、霧金四色。</p></figcaption></figure><figure class="pd-card"><img src="img/prod_4.jpg" alt="自然系列 金屬木紋鋁面板" loading="lazy" decoding="async"><figcaption><b>自然系列</b><span class="pd-en">金屬木紋鋁面板</span><p>鋁金屬材質、霧面不沾指紋，自然木紋設計；搭配黑、白、灰、金內芯，多色隨意組合。</p></figcaption></figure></div>
   <p class="pd-credit">產品圖與規格取自旺家官網，客戶自己的公開照片，仍需客戶同意使用</p>
   </section>
 
@@ -769,7 +769,7 @@ let payloadFailed = false;
 
 /* 改動 flex-cards.json 後請把 BUILD 往後跳一號：
    LINE 內建瀏覽器會快取檔案，不跳號會一直送出舊版卡片 */
-const BUILD = 'b408';
+const BUILD = 'b412';
 const PAGE_VER = '2026-12-29-1500' // 每次改頁面就改這個，用來確認手機拿到的是最新版
 
 /* ═══════ FLEX_PAYLOAD_START（由 build_flex.py 自動寫入，勿手改）═══════ */
@@ -2021,7 +2021,7 @@ bindRail();
     document.addEventListener('click', e => {
       const t = e.target;
       if(!t || !t.closest || !box.hidden) return;
-      const img = t.closest('.wall img, .craft img, #case img, #ach img');   /* 已被換成 .ph 的就不會命中 */
+      const img = t.closest('.wall img, .craft img, #case img, #ach img, #products img, #service img');   /* 已被換成 .ph 的就不會命中 */
       if(!img || !(img.currentSrc || img.src)) return;
       list = albumOf(img) || [];
       if(!list.length) return;
