@@ -1,0 +1,1682 @@
+{
+  "type": "flex",
+  "altText": "張勝傑｜旺家全球有限公司 業務經理 電子名片",
+  "contents": {
+    "type": "carousel",
+    "contents": [
+      {
+        "type": "bubble",
+        "size": "mega",
+        "styles": {
+          "body": {
+            "backgroundColor": "#1F553C"
+          },
+          "footer": {
+            "backgroundColor": "#E4F2EA"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "開關插座・木地板・磁磚・塗料",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#D3E8DC",
+              "wrap": false,
+              "margin": "none",
+              "align": "center",
+              "gravity": "center"
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "0px",
+          "backgroundColor": "#1F553C",
+          "height": "26px",
+          "justifyContent": "center"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "1 / 7",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#5C5A4A",
+              "wrap": false,
+              "margin": "none",
+              "align": "center"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://wonjia.cardtaiwan.com/img/icon-globe-d1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "官方網站",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#1F553C",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#C7E6D7",
+                    "endColor": "#B7DACA"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#D0EADE",
+                  "action": {
+                    "type": "uri",
+                    "label": "官方網站",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=wonjia&to=official&u=https%3A%2F%2Fwww.wonjia-global.com"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://wonjia.cardtaiwan.com/img/icon-line-d1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "LINE 諮詢",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#1F553C",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#C7E6D7",
+                    "endColor": "#B7DACA"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#D0EADE",
+                  "action": {
+                    "type": "uri",
+                    "label": "LINE 諮詢",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=wonjia&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~%40685lsndf"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://wonjia.cardtaiwan.com/img/icon-tel-d1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "撥打電話",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#1F553C",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#C7E6D7",
+                    "endColor": "#B7DACA"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#D0EADE",
+                  "action": {
+                    "type": "uri",
+                    "label": "撥打電話",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=wonjia&to=tel&u=tel%3A0919470701"
+                  }
+                }
+              ],
+              "spacing": "sm"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://wonjia.cardtaiwan.com/img/icon-share-d1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "分享名片",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#1F553C",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#C7E6D7",
+                    "endColor": "#B7DACA"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#D0EADE",
+                  "action": {
+                    "type": "uri",
+                    "label": "分享名片",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=wonjia&src=https%3A%2F%2Fwonjia.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-1000&v=2026-12-29-1000#share=1&c=wonjia&src=https%3A%2F%2Fwonjia.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-1000"
+                  }
+                }
+              ],
+              "spacing": "none",
+              "margin": "sm"
+            }
+          ],
+          "spacing": "sm",
+          "paddingAll": "10px"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://wonjia.cardtaiwan.com/img/card1-f75e9bd6.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover",
+          "action": {
+            "type": "uri",
+            "label": "開啟名片",
+            "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=wonjia&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-mkp4hAoE"
+          }
+        }
+      },
+      {
+        "type": "bubble",
+        "size": "mega",
+        "styles": {
+          "body": {
+            "backgroundColor": "#E4F2EA"
+          },
+          "footer": {
+            "backgroundColor": "#E4F2EA"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "適合誰找旺家・購買前常見問題",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#D3E8DC",
+              "wrap": false,
+              "margin": "none",
+              "align": "center",
+              "gravity": "center"
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "0px",
+          "backgroundColor": "#1F553C",
+          "height": "26px",
+          "justifyContent": "center"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "2 / 7",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#5C5A4A",
+              "wrap": false,
+              "margin": "none",
+              "align": "center"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://wonjia.cardtaiwan.com/img/icon-globe-d1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "官方網站",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#1F553C",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#C7E6D7",
+                    "endColor": "#B7DACA"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#D0EADE",
+                  "action": {
+                    "type": "uri",
+                    "label": "官方網站",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=wonjia&to=official&u=https%3A%2F%2Fwww.wonjia-global.com"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://wonjia.cardtaiwan.com/img/icon-line-d1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "LINE 諮詢",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#1F553C",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#C7E6D7",
+                    "endColor": "#B7DACA"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#D0EADE",
+                  "action": {
+                    "type": "uri",
+                    "label": "LINE 諮詢",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=wonjia&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~%40685lsndf"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://wonjia.cardtaiwan.com/img/icon-tel-d1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "撥打電話",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#1F553C",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#C7E6D7",
+                    "endColor": "#B7DACA"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#D0EADE",
+                  "action": {
+                    "type": "uri",
+                    "label": "撥打電話",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=wonjia&to=tel&u=tel%3A0919470701"
+                  }
+                }
+              ],
+              "spacing": "sm"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://wonjia.cardtaiwan.com/img/icon-share-d1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "分享名片",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#1F553C",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#C7E6D7",
+                    "endColor": "#B7DACA"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#D0EADE",
+                  "action": {
+                    "type": "uri",
+                    "label": "分享名片",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=wonjia&src=https%3A%2F%2Fwonjia.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-1000&v=2026-12-29-1000#share=1&c=wonjia&src=https%3A%2F%2Fwonjia.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-1000"
+                  }
+                }
+              ],
+              "spacing": "none",
+              "margin": "sm"
+            }
+          ],
+          "spacing": "sm",
+          "paddingAll": "10px"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://wonjia.cardtaiwan.com/img/card2-61d268f9.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover",
+          "action": {
+            "type": "uri",
+            "label": "開啟名片",
+            "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=wonjia&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-mkp4hAoE"
+          }
+        }
+      },
+      {
+        "type": "bubble",
+        "size": "mega",
+        "styles": {
+          "body": {
+            "backgroundColor": "#E4F2EA"
+          },
+          "footer": {
+            "backgroundColor": "#E4F2EA"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "代理顧家電氣・經銷木地板與磁磚",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#D3E8DC",
+              "wrap": false,
+              "margin": "none",
+              "align": "center",
+              "gravity": "center"
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "0px",
+          "backgroundColor": "#1F553C",
+          "height": "26px",
+          "justifyContent": "center"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "3 / 7",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#5C5A4A",
+              "wrap": false,
+              "margin": "none",
+              "align": "center"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://wonjia.cardtaiwan.com/img/icon-globe-d1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "官方網站",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#1F553C",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#C7E6D7",
+                    "endColor": "#B7DACA"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#D0EADE",
+                  "action": {
+                    "type": "uri",
+                    "label": "官方網站",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=wonjia&to=official&u=https%3A%2F%2Fwww.wonjia-global.com"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://wonjia.cardtaiwan.com/img/icon-line-d1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "LINE 諮詢",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#1F553C",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#C7E6D7",
+                    "endColor": "#B7DACA"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#D0EADE",
+                  "action": {
+                    "type": "uri",
+                    "label": "LINE 諮詢",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=wonjia&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~%40685lsndf"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://wonjia.cardtaiwan.com/img/icon-tel-d1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "撥打電話",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#1F553C",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#C7E6D7",
+                    "endColor": "#B7DACA"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#D0EADE",
+                  "action": {
+                    "type": "uri",
+                    "label": "撥打電話",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=wonjia&to=tel&u=tel%3A0919470701"
+                  }
+                }
+              ],
+              "spacing": "sm"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://wonjia.cardtaiwan.com/img/icon-share-d1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "分享名片",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#1F553C",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#C7E6D7",
+                    "endColor": "#B7DACA"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#D0EADE",
+                  "action": {
+                    "type": "uri",
+                    "label": "分享名片",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=wonjia&src=https%3A%2F%2Fwonjia.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-1000&v=2026-12-29-1000#share=1&c=wonjia&src=https%3A%2F%2Fwonjia.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-1000"
+                  }
+                }
+              ],
+              "spacing": "none",
+              "margin": "sm"
+            }
+          ],
+          "spacing": "sm",
+          "paddingAll": "10px"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://wonjia.cardtaiwan.com/img/card3-a0937033.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover",
+          "action": {
+            "type": "uri",
+            "label": "開啟名片",
+            "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=wonjia&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-mkp4hAoE"
+          }
+        }
+      },
+      {
+        "type": "bubble",
+        "size": "mega",
+        "styles": {
+          "body": {
+            "backgroundColor": "#E4F2EA"
+          },
+          "footer": {
+            "backgroundColor": "#E4F2EA"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "取自官網「旺家優勢」",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#D3E8DC",
+              "wrap": false,
+              "margin": "none",
+              "align": "center",
+              "gravity": "center"
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "0px",
+          "backgroundColor": "#1F553C",
+          "height": "26px",
+          "justifyContent": "center"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "4 / 7",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#5C5A4A",
+              "wrap": false,
+              "margin": "none",
+              "align": "center"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://wonjia.cardtaiwan.com/img/icon-globe-d1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "官方網站",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#1F553C",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#C7E6D7",
+                    "endColor": "#B7DACA"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#D0EADE",
+                  "action": {
+                    "type": "uri",
+                    "label": "官方網站",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=wonjia&to=official&u=https%3A%2F%2Fwww.wonjia-global.com"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://wonjia.cardtaiwan.com/img/icon-line-d1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "LINE 諮詢",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#1F553C",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#C7E6D7",
+                    "endColor": "#B7DACA"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#D0EADE",
+                  "action": {
+                    "type": "uri",
+                    "label": "LINE 諮詢",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=wonjia&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~%40685lsndf"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://wonjia.cardtaiwan.com/img/icon-tel-d1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "撥打電話",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#1F553C",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#C7E6D7",
+                    "endColor": "#B7DACA"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#D0EADE",
+                  "action": {
+                    "type": "uri",
+                    "label": "撥打電話",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=wonjia&to=tel&u=tel%3A0919470701"
+                  }
+                }
+              ],
+              "spacing": "sm"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://wonjia.cardtaiwan.com/img/icon-share-d1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "分享名片",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#1F553C",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#C7E6D7",
+                    "endColor": "#B7DACA"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#D0EADE",
+                  "action": {
+                    "type": "uri",
+                    "label": "分享名片",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=wonjia&src=https%3A%2F%2Fwonjia.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-1000&v=2026-12-29-1000#share=1&c=wonjia&src=https%3A%2F%2Fwonjia.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-1000"
+                  }
+                }
+              ],
+              "spacing": "none",
+              "margin": "sm"
+            }
+          ],
+          "spacing": "sm",
+          "paddingAll": "10px"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://wonjia.cardtaiwan.com/img/card4-8b90b22c.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover",
+          "action": {
+            "type": "uri",
+            "label": "開啟名片",
+            "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=wonjia&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-mkp4hAoE"
+          }
+        }
+      },
+      {
+        "type": "bubble",
+        "size": "mega",
+        "styles": {
+          "body": {
+            "backgroundColor": "#E4F2EA"
+          },
+          "footer": {
+            "backgroundColor": "#E4F2EA"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "手機・LINE・市話・Email",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#D3E8DC",
+              "wrap": false,
+              "margin": "none",
+              "align": "center",
+              "gravity": "center"
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "0px",
+          "backgroundColor": "#1F553C",
+          "height": "26px",
+          "justifyContent": "center"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "5 / 7",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#5C5A4A",
+              "wrap": false,
+              "margin": "none",
+              "align": "center"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://wonjia.cardtaiwan.com/img/icon-globe-d1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "官方網站",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#1F553C",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#C7E6D7",
+                    "endColor": "#B7DACA"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#D0EADE",
+                  "action": {
+                    "type": "uri",
+                    "label": "官方網站",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=wonjia&to=official&u=https%3A%2F%2Fwww.wonjia-global.com"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://wonjia.cardtaiwan.com/img/icon-line-d1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "LINE 諮詢",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#1F553C",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#C7E6D7",
+                    "endColor": "#B7DACA"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#D0EADE",
+                  "action": {
+                    "type": "uri",
+                    "label": "LINE 諮詢",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=wonjia&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~%40685lsndf"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://wonjia.cardtaiwan.com/img/icon-tel-d1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "撥打電話",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#1F553C",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#C7E6D7",
+                    "endColor": "#B7DACA"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#D0EADE",
+                  "action": {
+                    "type": "uri",
+                    "label": "撥打電話",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=wonjia&to=tel&u=tel%3A0919470701"
+                  }
+                }
+              ],
+              "spacing": "sm"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://wonjia.cardtaiwan.com/img/icon-share-d1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "分享名片",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#1F553C",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#C7E6D7",
+                    "endColor": "#B7DACA"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#D0EADE",
+                  "action": {
+                    "type": "uri",
+                    "label": "分享名片",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=wonjia&src=https%3A%2F%2Fwonjia.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-1000&v=2026-12-29-1000#share=1&c=wonjia&src=https%3A%2F%2Fwonjia.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-1000"
+                  }
+                }
+              ],
+              "spacing": "none",
+              "margin": "sm"
+            }
+          ],
+          "spacing": "sm",
+          "paddingAll": "10px"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://wonjia.cardtaiwan.com/img/card5-987b675f.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover",
+          "action": {
+            "type": "uri",
+            "label": "開啟名片",
+            "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=wonjia&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-mkp4hAoE"
+          }
+        }
+      },
+      {
+        "type": "bubble",
+        "size": "mega",
+        "styles": {
+          "body": {
+            "backgroundColor": "#E4F2EA"
+          },
+          "footer": {
+            "backgroundColor": "#E4F2EA"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "代理顧家電氣（取自官網）",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#D3E8DC",
+              "wrap": false,
+              "margin": "none",
+              "align": "center",
+              "gravity": "center"
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "0px",
+          "backgroundColor": "#1F553C",
+          "height": "26px",
+          "justifyContent": "center"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "6 / 7",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#5C5A4A",
+              "wrap": false,
+              "margin": "none",
+              "align": "center"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://wonjia.cardtaiwan.com/img/icon-globe-d1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "官方網站",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#1F553C",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#C7E6D7",
+                    "endColor": "#B7DACA"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#D0EADE",
+                  "action": {
+                    "type": "uri",
+                    "label": "官方網站",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=wonjia&to=official&u=https%3A%2F%2Fwww.wonjia-global.com"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://wonjia.cardtaiwan.com/img/icon-line-d1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "LINE 諮詢",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#1F553C",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#C7E6D7",
+                    "endColor": "#B7DACA"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#D0EADE",
+                  "action": {
+                    "type": "uri",
+                    "label": "LINE 諮詢",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=wonjia&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~%40685lsndf"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://wonjia.cardtaiwan.com/img/icon-tel-d1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "撥打電話",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#1F553C",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#C7E6D7",
+                    "endColor": "#B7DACA"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#D0EADE",
+                  "action": {
+                    "type": "uri",
+                    "label": "撥打電話",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=wonjia&to=tel&u=tel%3A0919470701"
+                  }
+                }
+              ],
+              "spacing": "sm"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://wonjia.cardtaiwan.com/img/icon-share-d1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "分享名片",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#1F553C",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#C7E6D7",
+                    "endColor": "#B7DACA"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#D0EADE",
+                  "action": {
+                    "type": "uri",
+                    "label": "分享名片",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=wonjia&src=https%3A%2F%2Fwonjia.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-1000&v=2026-12-29-1000#share=1&c=wonjia&src=https%3A%2F%2Fwonjia.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-1000"
+                  }
+                }
+              ],
+              "spacing": "none",
+              "margin": "sm"
+            }
+          ],
+          "spacing": "sm",
+          "paddingAll": "10px"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://wonjia.cardtaiwan.com/img/card6-65fcd8a2.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover",
+          "action": {
+            "type": "uri",
+            "label": "開啟名片",
+            "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=wonjia&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-mkp4hAoE"
+          }
+        }
+      },
+      {
+        "type": "bubble",
+        "size": "mega",
+        "styles": {
+          "body": {
+            "backgroundColor": "#E4F2EA"
+          },
+          "footer": {
+            "backgroundColor": "#E4F2EA"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "歡迎來電、加 LINE 詢問",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#D3E8DC",
+              "wrap": false,
+              "margin": "none",
+              "align": "center",
+              "gravity": "center"
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "0px",
+          "backgroundColor": "#1F553C",
+          "height": "26px",
+          "justifyContent": "center"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "7 / 7",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#5C5A4A",
+              "wrap": false,
+              "margin": "none",
+              "align": "center"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://wonjia.cardtaiwan.com/img/icon-globe-d1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "官方網站",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#1F553C",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#C7E6D7",
+                    "endColor": "#B7DACA"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#D0EADE",
+                  "action": {
+                    "type": "uri",
+                    "label": "官方網站",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=wonjia&to=official&u=https%3A%2F%2Fwww.wonjia-global.com"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://wonjia.cardtaiwan.com/img/icon-line-d1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "LINE 諮詢",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#1F553C",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#C7E6D7",
+                    "endColor": "#B7DACA"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#D0EADE",
+                  "action": {
+                    "type": "uri",
+                    "label": "LINE 諮詢",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=wonjia&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~%40685lsndf"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://wonjia.cardtaiwan.com/img/icon-tel-d1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "撥打電話",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#1F553C",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#C7E6D7",
+                    "endColor": "#B7DACA"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#D0EADE",
+                  "action": {
+                    "type": "uri",
+                    "label": "撥打電話",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=wonjia&to=tel&u=tel%3A0919470701"
+                  }
+                }
+              ],
+              "spacing": "sm"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://wonjia.cardtaiwan.com/img/icon-share-d1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "分享名片",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#1F553C",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#C7E6D7",
+                    "endColor": "#B7DACA"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#D0EADE",
+                  "action": {
+                    "type": "uri",
+                    "label": "分享名片",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=wonjia&src=https%3A%2F%2Fwonjia.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-1000&v=2026-12-29-1000#share=1&c=wonjia&src=https%3A%2F%2Fwonjia.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-1000"
+                  }
+                }
+              ],
+              "spacing": "none",
+              "margin": "sm"
+            }
+          ],
+          "spacing": "sm",
+          "paddingAll": "10px"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://wonjia.cardtaiwan.com/img/card7-5e7aa2ba.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover",
+          "action": {
+            "type": "uri",
+            "label": "開啟名片",
+            "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=wonjia&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-mkp4hAoE"
+          }
+        }
+      }
+    ]
+  }
+}
