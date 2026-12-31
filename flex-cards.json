@@ -9,10 +9,10 @@
         "size": "mega",
         "styles": {
           "body": {
-            "backgroundColor": "#1F553C"
+            "backgroundColor": "#2B2824"
           },
           "footer": {
-            "backgroundColor": "#E4F2EA"
+            "backgroundColor": "#F5F0E6"
           }
         },
         "body": {
@@ -24,7 +24,7 @@
               "text": "開關插座・木地板・磁磚・塗料",
               "size": "xxs",
               "weight": "regular",
-              "color": "#D3E8DC",
+              "color": "#E8DEC9",
               "wrap": false,
               "margin": "none",
               "align": "center",
@@ -33,7 +33,7 @@
           ],
           "spacing": "none",
           "paddingAll": "0px",
-          "backgroundColor": "#1F553C",
+          "backgroundColor": "#2B2824",
           "height": "26px",
           "justifyContent": "center"
         },
@@ -61,7 +61,7 @@
                   "contents": [
                     {
                       "type": "image",
-                      "url": "https://jay.cardtaiwan.com/img/icon-globe-d1.png",
+                      "url": "https://jay.cardtaiwan.com/img/icon-line-d2.png",
                       "size": "20px",
                       "aspectRatio": "1:1",
                       "aspectMode": "cover",
@@ -69,10 +69,10 @@
                     },
                     {
                       "type": "text",
-                      "text": "官方網站",
+                      "text": "LINE",
                       "size": "xxs",
                       "weight": "bold",
-                      "color": "#1F553C",
+                      "color": "#2B2824",
                       "wrap": true,
                       "align": "center"
                     }
@@ -82,56 +82,16 @@
                   "background": {
                     "type": "linearGradient",
                     "angle": "90deg",
-                    "startColor": "#C7E6D7",
-                    "endColor": "#B7DACA"
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
                   },
                   "cornerRadius": "100px",
                   "flex": 1,
                   "borderWidth": "1px",
-                  "borderColor": "#D0EADE",
+                  "borderColor": "#DAC39D",
                   "action": {
                     "type": "uri",
-                    "label": "官方網站",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=jay&to=official&u=https%3A%2F%2Fwww.wonjia-global.com"
-                  }
-                },
-                {
-                  "type": "box",
-                  "layout": "vertical",
-                  "contents": [
-                    {
-                      "type": "image",
-                      "url": "https://jay.cardtaiwan.com/img/icon-line-d1.png",
-                      "size": "20px",
-                      "aspectRatio": "1:1",
-                      "aspectMode": "cover",
-                      "flex": 0
-                    },
-                    {
-                      "type": "text",
-                      "text": "LINE 諮詢",
-                      "size": "xxs",
-                      "weight": "bold",
-                      "color": "#1F553C",
-                      "wrap": true,
-                      "align": "center"
-                    }
-                  ],
-                  "spacing": "xs",
-                  "paddingAll": "10px",
-                  "background": {
-                    "type": "linearGradient",
-                    "angle": "90deg",
-                    "startColor": "#C7E6D7",
-                    "endColor": "#B7DACA"
-                  },
-                  "cornerRadius": "100px",
-                  "flex": 1,
-                  "borderWidth": "1px",
-                  "borderColor": "#D0EADE",
-                  "action": {
-                    "type": "uri",
-                    "label": "LINE 諮詢",
+                    "label": "LINE",
                     "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=jay&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~%40685lsndf"
                   }
                 },
@@ -141,7 +101,47 @@
                   "contents": [
                     {
                       "type": "image",
-                      "url": "https://jay.cardtaiwan.com/img/icon-tel-d1.png",
+                      "url": "https://jay.cardtaiwan.com/img/icon-globe-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "旺家官網",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "旺家官網",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=jay&to=official&u=https%3A%2F%2Fwww.wonjia-global.com"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://jay.cardtaiwan.com/img/icon-tel-d2.png",
                       "size": "20px",
                       "aspectRatio": "1:1",
                       "aspectMode": "cover",
@@ -152,7 +152,7 @@
                       "text": "撥打電話",
                       "size": "xxs",
                       "weight": "bold",
-                      "color": "#1F553C",
+                      "color": "#2B2824",
                       "wrap": true,
                       "align": "center"
                     }
@@ -162,13 +162,13 @@
                   "background": {
                     "type": "linearGradient",
                     "angle": "90deg",
-                    "startColor": "#C7E6D7",
-                    "endColor": "#B7DACA"
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
                   },
                   "cornerRadius": "100px",
                   "flex": 1,
                   "borderWidth": "1px",
-                  "borderColor": "#D0EADE",
+                  "borderColor": "#DAC39D",
                   "action": {
                     "type": "uri",
                     "label": "撥打電話",
@@ -188,7 +188,7 @@
                   "contents": [
                     {
                       "type": "image",
-                      "url": "https://jay.cardtaiwan.com/img/icon-share-d1.png",
+                      "url": "https://jay.cardtaiwan.com/img/icon-share-d2.png",
                       "size": "20px",
                       "aspectRatio": "1:1",
                       "aspectMode": "cover",
@@ -199,7 +199,7 @@
                       "text": "分享名片",
                       "size": "xxs",
                       "weight": "bold",
-                      "color": "#1F553C",
+                      "color": "#2B2824",
                       "wrap": true,
                       "align": "center"
                     }
@@ -209,17 +209,17 @@
                   "background": {
                     "type": "linearGradient",
                     "angle": "90deg",
-                    "startColor": "#C7E6D7",
-                    "endColor": "#B7DACA"
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
                   },
                   "cornerRadius": "100px",
                   "flex": 1,
                   "borderWidth": "1px",
-                  "borderColor": "#D0EADE",
+                  "borderColor": "#DAC39D",
                   "action": {
                     "type": "uri",
                     "label": "分享名片",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=jay&src=https%3A%2F%2Fjay.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2500&v=2026-12-29-2500#share=1&c=jay&src=https%3A%2F%2Fjay.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2500"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=jay&src=https%3A%2F%2Fjay.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-31-1600&v=2026-12-31-1600#share=1&c=jay&src=https%3A%2F%2Fjay.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-31-1600"
                   }
                 }
               ],
@@ -231,16 +231,51 @@
           "paddingAll": "10px"
         },
         "hero": {
-          "type": "image",
-          "url": "https://jay.cardtaiwan.com/img/card1-f75e9bd6.jpg",
-          "size": "full",
-          "aspectRatio": "3:4",
-          "aspectMode": "cover",
-          "action": {
-            "type": "uri",
-            "label": "開啟名片",
-            "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=jay&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-mkp4hAoE"
-          }
+          "type": "box",
+          "layout": "vertical",
+          "paddingAll": "0px",
+          "contents": [
+            {
+              "type": "image",
+              "url": "https://jay.cardtaiwan.com/img/card1-156e758e.jpg",
+              "size": "full",
+              "aspectRatio": "3:4",
+              "aspectMode": "cover",
+              "action": {
+                "type": "uri",
+                "label": "開啟名片",
+                "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=jay&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-mkp4hAoE"
+              }
+            },
+            {
+              "type": "box",
+              "layout": "vertical",
+              "position": "absolute",
+              "offsetBottom": "10px",
+              "offsetEnd": "10px",
+              "paddingTop": "4px",
+              "paddingBottom": "4px",
+              "paddingStart": "10px",
+              "paddingEnd": "10px",
+              "backgroundColor": "#2B2824CC",
+              "cornerRadius": "12px",
+              "action": {
+                "type": "uri",
+                "label": "開啟名片",
+                "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=jay&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-mkp4hAoE"
+              },
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "點擊看更多資訊",
+                  "size": "xs",
+                  "color": "#FFFFFF",
+                  "wrap": false,
+                  "align": "center"
+                }
+              ]
+            }
+          ]
         }
       },
       {
@@ -248,10 +283,10 @@
         "size": "mega",
         "styles": {
           "body": {
-            "backgroundColor": "#E4F2EA"
+            "backgroundColor": "#F5F0E6"
           },
           "footer": {
-            "backgroundColor": "#E4F2EA"
+            "backgroundColor": "#F5F0E6"
           }
         },
         "body": {
@@ -260,10 +295,10 @@
           "contents": [
             {
               "type": "text",
-              "text": "適合誰找旺家・購買前常見問題",
+              "text": "住宅屋主・辦公業主・商空業主・設計師・批發採購・裝修師傅",
               "size": "xxs",
               "weight": "regular",
-              "color": "#D3E8DC",
+              "color": "#E8DEC9",
               "wrap": false,
               "margin": "none",
               "align": "center",
@@ -272,7 +307,7 @@
           ],
           "spacing": "none",
           "paddingAll": "0px",
-          "backgroundColor": "#1F553C",
+          "backgroundColor": "#2B2824",
           "height": "26px",
           "justifyContent": "center"
         },
@@ -300,7 +335,7 @@
                   "contents": [
                     {
                       "type": "image",
-                      "url": "https://jay.cardtaiwan.com/img/icon-globe-d1.png",
+                      "url": "https://jay.cardtaiwan.com/img/icon-line-d2.png",
                       "size": "20px",
                       "aspectRatio": "1:1",
                       "aspectMode": "cover",
@@ -308,10 +343,10 @@
                     },
                     {
                       "type": "text",
-                      "text": "官方網站",
+                      "text": "LINE",
                       "size": "xxs",
                       "weight": "bold",
-                      "color": "#1F553C",
+                      "color": "#2B2824",
                       "wrap": true,
                       "align": "center"
                     }
@@ -321,56 +356,16 @@
                   "background": {
                     "type": "linearGradient",
                     "angle": "90deg",
-                    "startColor": "#C7E6D7",
-                    "endColor": "#B7DACA"
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
                   },
                   "cornerRadius": "100px",
                   "flex": 1,
                   "borderWidth": "1px",
-                  "borderColor": "#D0EADE",
+                  "borderColor": "#DAC39D",
                   "action": {
                     "type": "uri",
-                    "label": "官方網站",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=jay&to=official&u=https%3A%2F%2Fwww.wonjia-global.com"
-                  }
-                },
-                {
-                  "type": "box",
-                  "layout": "vertical",
-                  "contents": [
-                    {
-                      "type": "image",
-                      "url": "https://jay.cardtaiwan.com/img/icon-line-d1.png",
-                      "size": "20px",
-                      "aspectRatio": "1:1",
-                      "aspectMode": "cover",
-                      "flex": 0
-                    },
-                    {
-                      "type": "text",
-                      "text": "LINE 諮詢",
-                      "size": "xxs",
-                      "weight": "bold",
-                      "color": "#1F553C",
-                      "wrap": true,
-                      "align": "center"
-                    }
-                  ],
-                  "spacing": "xs",
-                  "paddingAll": "10px",
-                  "background": {
-                    "type": "linearGradient",
-                    "angle": "90deg",
-                    "startColor": "#C7E6D7",
-                    "endColor": "#B7DACA"
-                  },
-                  "cornerRadius": "100px",
-                  "flex": 1,
-                  "borderWidth": "1px",
-                  "borderColor": "#D0EADE",
-                  "action": {
-                    "type": "uri",
-                    "label": "LINE 諮詢",
+                    "label": "LINE",
                     "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=jay&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~%40685lsndf"
                   }
                 },
@@ -380,7 +375,47 @@
                   "contents": [
                     {
                       "type": "image",
-                      "url": "https://jay.cardtaiwan.com/img/icon-tel-d1.png",
+                      "url": "https://jay.cardtaiwan.com/img/icon-globe-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "旺家官網",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "旺家官網",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=jay&to=official&u=https%3A%2F%2Fwww.wonjia-global.com"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://jay.cardtaiwan.com/img/icon-tel-d2.png",
                       "size": "20px",
                       "aspectRatio": "1:1",
                       "aspectMode": "cover",
@@ -391,7 +426,7 @@
                       "text": "撥打電話",
                       "size": "xxs",
                       "weight": "bold",
-                      "color": "#1F553C",
+                      "color": "#2B2824",
                       "wrap": true,
                       "align": "center"
                     }
@@ -401,13 +436,13 @@
                   "background": {
                     "type": "linearGradient",
                     "angle": "90deg",
-                    "startColor": "#C7E6D7",
-                    "endColor": "#B7DACA"
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
                   },
                   "cornerRadius": "100px",
                   "flex": 1,
                   "borderWidth": "1px",
-                  "borderColor": "#D0EADE",
+                  "borderColor": "#DAC39D",
                   "action": {
                     "type": "uri",
                     "label": "撥打電話",
@@ -427,7 +462,7 @@
                   "contents": [
                     {
                       "type": "image",
-                      "url": "https://jay.cardtaiwan.com/img/icon-share-d1.png",
+                      "url": "https://jay.cardtaiwan.com/img/icon-share-d2.png",
                       "size": "20px",
                       "aspectRatio": "1:1",
                       "aspectMode": "cover",
@@ -438,7 +473,7 @@
                       "text": "分享名片",
                       "size": "xxs",
                       "weight": "bold",
-                      "color": "#1F553C",
+                      "color": "#2B2824",
                       "wrap": true,
                       "align": "center"
                     }
@@ -448,17 +483,17 @@
                   "background": {
                     "type": "linearGradient",
                     "angle": "90deg",
-                    "startColor": "#C7E6D7",
-                    "endColor": "#B7DACA"
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
                   },
                   "cornerRadius": "100px",
                   "flex": 1,
                   "borderWidth": "1px",
-                  "borderColor": "#D0EADE",
+                  "borderColor": "#DAC39D",
                   "action": {
                     "type": "uri",
                     "label": "分享名片",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=jay&src=https%3A%2F%2Fjay.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2500&v=2026-12-29-2500#share=1&c=jay&src=https%3A%2F%2Fjay.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2500"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=jay&src=https%3A%2F%2Fjay.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-31-1600&v=2026-12-31-1600#share=1&c=jay&src=https%3A%2F%2Fjay.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-31-1600"
                   }
                 }
               ],
@@ -471,7 +506,7 @@
         },
         "hero": {
           "type": "image",
-          "url": "https://jay.cardtaiwan.com/img/card2-61d268f9.jpg",
+          "url": "https://jay.cardtaiwan.com/img/card2-930c0db7.jpg",
           "size": "full",
           "aspectRatio": "3:4",
           "aspectMode": "cover",
@@ -487,10 +522,10 @@
         "size": "mega",
         "styles": {
           "body": {
-            "backgroundColor": "#E4F2EA"
+            "backgroundColor": "#F5F0E6"
           },
           "footer": {
-            "backgroundColor": "#E4F2EA"
+            "backgroundColor": "#F5F0E6"
           }
         },
         "body": {
@@ -499,10 +534,10 @@
           "contents": [
             {
               "type": "text",
-              "text": "代理顧家電氣・經銷木地板與磁磚",
+              "text": "從地板、磁磚到開關插座，一次備齊",
               "size": "xxs",
               "weight": "regular",
-              "color": "#D3E8DC",
+              "color": "#E8DEC9",
               "wrap": false,
               "margin": "none",
               "align": "center",
@@ -511,7 +546,7 @@
           ],
           "spacing": "none",
           "paddingAll": "0px",
-          "backgroundColor": "#1F553C",
+          "backgroundColor": "#2B2824",
           "height": "26px",
           "justifyContent": "center"
         },
@@ -539,7 +574,7 @@
                   "contents": [
                     {
                       "type": "image",
-                      "url": "https://jay.cardtaiwan.com/img/icon-globe-d1.png",
+                      "url": "https://jay.cardtaiwan.com/img/icon-line-d2.png",
                       "size": "20px",
                       "aspectRatio": "1:1",
                       "aspectMode": "cover",
@@ -547,10 +582,10 @@
                     },
                     {
                       "type": "text",
-                      "text": "官方網站",
+                      "text": "LINE",
                       "size": "xxs",
                       "weight": "bold",
-                      "color": "#1F553C",
+                      "color": "#2B2824",
                       "wrap": true,
                       "align": "center"
                     }
@@ -560,56 +595,16 @@
                   "background": {
                     "type": "linearGradient",
                     "angle": "90deg",
-                    "startColor": "#C7E6D7",
-                    "endColor": "#B7DACA"
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
                   },
                   "cornerRadius": "100px",
                   "flex": 1,
                   "borderWidth": "1px",
-                  "borderColor": "#D0EADE",
+                  "borderColor": "#DAC39D",
                   "action": {
                     "type": "uri",
-                    "label": "官方網站",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=jay&to=official&u=https%3A%2F%2Fwww.wonjia-global.com"
-                  }
-                },
-                {
-                  "type": "box",
-                  "layout": "vertical",
-                  "contents": [
-                    {
-                      "type": "image",
-                      "url": "https://jay.cardtaiwan.com/img/icon-line-d1.png",
-                      "size": "20px",
-                      "aspectRatio": "1:1",
-                      "aspectMode": "cover",
-                      "flex": 0
-                    },
-                    {
-                      "type": "text",
-                      "text": "LINE 諮詢",
-                      "size": "xxs",
-                      "weight": "bold",
-                      "color": "#1F553C",
-                      "wrap": true,
-                      "align": "center"
-                    }
-                  ],
-                  "spacing": "xs",
-                  "paddingAll": "10px",
-                  "background": {
-                    "type": "linearGradient",
-                    "angle": "90deg",
-                    "startColor": "#C7E6D7",
-                    "endColor": "#B7DACA"
-                  },
-                  "cornerRadius": "100px",
-                  "flex": 1,
-                  "borderWidth": "1px",
-                  "borderColor": "#D0EADE",
-                  "action": {
-                    "type": "uri",
-                    "label": "LINE 諮詢",
+                    "label": "LINE",
                     "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=jay&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~%40685lsndf"
                   }
                 },
@@ -619,7 +614,47 @@
                   "contents": [
                     {
                       "type": "image",
-                      "url": "https://jay.cardtaiwan.com/img/icon-tel-d1.png",
+                      "url": "https://jay.cardtaiwan.com/img/icon-globe-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "旺家官網",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "旺家官網",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=jay&to=official&u=https%3A%2F%2Fwww.wonjia-global.com"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://jay.cardtaiwan.com/img/icon-tel-d2.png",
                       "size": "20px",
                       "aspectRatio": "1:1",
                       "aspectMode": "cover",
@@ -630,7 +665,7 @@
                       "text": "撥打電話",
                       "size": "xxs",
                       "weight": "bold",
-                      "color": "#1F553C",
+                      "color": "#2B2824",
                       "wrap": true,
                       "align": "center"
                     }
@@ -640,13 +675,13 @@
                   "background": {
                     "type": "linearGradient",
                     "angle": "90deg",
-                    "startColor": "#C7E6D7",
-                    "endColor": "#B7DACA"
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
                   },
                   "cornerRadius": "100px",
                   "flex": 1,
                   "borderWidth": "1px",
-                  "borderColor": "#D0EADE",
+                  "borderColor": "#DAC39D",
                   "action": {
                     "type": "uri",
                     "label": "撥打電話",
@@ -666,7 +701,7 @@
                   "contents": [
                     {
                       "type": "image",
-                      "url": "https://jay.cardtaiwan.com/img/icon-share-d1.png",
+                      "url": "https://jay.cardtaiwan.com/img/icon-share-d2.png",
                       "size": "20px",
                       "aspectRatio": "1:1",
                       "aspectMode": "cover",
@@ -677,7 +712,7 @@
                       "text": "分享名片",
                       "size": "xxs",
                       "weight": "bold",
-                      "color": "#1F553C",
+                      "color": "#2B2824",
                       "wrap": true,
                       "align": "center"
                     }
@@ -687,17 +722,17 @@
                   "background": {
                     "type": "linearGradient",
                     "angle": "90deg",
-                    "startColor": "#C7E6D7",
-                    "endColor": "#B7DACA"
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
                   },
                   "cornerRadius": "100px",
                   "flex": 1,
                   "borderWidth": "1px",
-                  "borderColor": "#D0EADE",
+                  "borderColor": "#DAC39D",
                   "action": {
                     "type": "uri",
                     "label": "分享名片",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=jay&src=https%3A%2F%2Fjay.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2500&v=2026-12-29-2500#share=1&c=jay&src=https%3A%2F%2Fjay.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2500"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=jay&src=https%3A%2F%2Fjay.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-31-1600&v=2026-12-31-1600#share=1&c=jay&src=https%3A%2F%2Fjay.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-31-1600"
                   }
                 }
               ],
@@ -710,7 +745,7 @@
         },
         "hero": {
           "type": "image",
-          "url": "https://jay.cardtaiwan.com/img/card3-a0937033.jpg",
+          "url": "https://jay.cardtaiwan.com/img/card3-6d8e7c81.jpg",
           "size": "full",
           "aspectRatio": "3:4",
           "aspectMode": "cover",
@@ -726,10 +761,10 @@
         "size": "mega",
         "styles": {
           "body": {
-            "backgroundColor": "#E4F2EA"
+            "backgroundColor": "#F5F0E6"
           },
           "footer": {
-            "backgroundColor": "#E4F2EA"
+            "backgroundColor": "#F5F0E6"
           }
         },
         "body": {
@@ -738,10 +773,10 @@
           "contents": [
             {
               "type": "text",
-              "text": "商檢合格・2–4 天出貨・保固一年",
+              "text": "BSMI 商檢合格・11 個木地板品牌・4 大系列開關插座",
               "size": "xxs",
               "weight": "regular",
-              "color": "#D3E8DC",
+              "color": "#E8DEC9",
               "wrap": false,
               "margin": "none",
               "align": "center",
@@ -750,7 +785,7 @@
           ],
           "spacing": "none",
           "paddingAll": "0px",
-          "backgroundColor": "#1F553C",
+          "backgroundColor": "#2B2824",
           "height": "26px",
           "justifyContent": "center"
         },
@@ -778,7 +813,7 @@
                   "contents": [
                     {
                       "type": "image",
-                      "url": "https://jay.cardtaiwan.com/img/icon-globe-d1.png",
+                      "url": "https://jay.cardtaiwan.com/img/icon-line-d2.png",
                       "size": "20px",
                       "aspectRatio": "1:1",
                       "aspectMode": "cover",
@@ -786,10 +821,10 @@
                     },
                     {
                       "type": "text",
-                      "text": "官方網站",
+                      "text": "LINE",
                       "size": "xxs",
                       "weight": "bold",
-                      "color": "#1F553C",
+                      "color": "#2B2824",
                       "wrap": true,
                       "align": "center"
                     }
@@ -799,56 +834,16 @@
                   "background": {
                     "type": "linearGradient",
                     "angle": "90deg",
-                    "startColor": "#C7E6D7",
-                    "endColor": "#B7DACA"
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
                   },
                   "cornerRadius": "100px",
                   "flex": 1,
                   "borderWidth": "1px",
-                  "borderColor": "#D0EADE",
+                  "borderColor": "#DAC39D",
                   "action": {
                     "type": "uri",
-                    "label": "官方網站",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=jay&to=official&u=https%3A%2F%2Fwww.wonjia-global.com"
-                  }
-                },
-                {
-                  "type": "box",
-                  "layout": "vertical",
-                  "contents": [
-                    {
-                      "type": "image",
-                      "url": "https://jay.cardtaiwan.com/img/icon-line-d1.png",
-                      "size": "20px",
-                      "aspectRatio": "1:1",
-                      "aspectMode": "cover",
-                      "flex": 0
-                    },
-                    {
-                      "type": "text",
-                      "text": "LINE 諮詢",
-                      "size": "xxs",
-                      "weight": "bold",
-                      "color": "#1F553C",
-                      "wrap": true,
-                      "align": "center"
-                    }
-                  ],
-                  "spacing": "xs",
-                  "paddingAll": "10px",
-                  "background": {
-                    "type": "linearGradient",
-                    "angle": "90deg",
-                    "startColor": "#C7E6D7",
-                    "endColor": "#B7DACA"
-                  },
-                  "cornerRadius": "100px",
-                  "flex": 1,
-                  "borderWidth": "1px",
-                  "borderColor": "#D0EADE",
-                  "action": {
-                    "type": "uri",
-                    "label": "LINE 諮詢",
+                    "label": "LINE",
                     "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=jay&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~%40685lsndf"
                   }
                 },
@@ -858,7 +853,47 @@
                   "contents": [
                     {
                       "type": "image",
-                      "url": "https://jay.cardtaiwan.com/img/icon-tel-d1.png",
+                      "url": "https://jay.cardtaiwan.com/img/icon-globe-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "旺家官網",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "旺家官網",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=jay&to=official&u=https%3A%2F%2Fwww.wonjia-global.com"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://jay.cardtaiwan.com/img/icon-tel-d2.png",
                       "size": "20px",
                       "aspectRatio": "1:1",
                       "aspectMode": "cover",
@@ -869,7 +904,7 @@
                       "text": "撥打電話",
                       "size": "xxs",
                       "weight": "bold",
-                      "color": "#1F553C",
+                      "color": "#2B2824",
                       "wrap": true,
                       "align": "center"
                     }
@@ -879,13 +914,13 @@
                   "background": {
                     "type": "linearGradient",
                     "angle": "90deg",
-                    "startColor": "#C7E6D7",
-                    "endColor": "#B7DACA"
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
                   },
                   "cornerRadius": "100px",
                   "flex": 1,
                   "borderWidth": "1px",
-                  "borderColor": "#D0EADE",
+                  "borderColor": "#DAC39D",
                   "action": {
                     "type": "uri",
                     "label": "撥打電話",
@@ -905,7 +940,7 @@
                   "contents": [
                     {
                       "type": "image",
-                      "url": "https://jay.cardtaiwan.com/img/icon-share-d1.png",
+                      "url": "https://jay.cardtaiwan.com/img/icon-share-d2.png",
                       "size": "20px",
                       "aspectRatio": "1:1",
                       "aspectMode": "cover",
@@ -916,7 +951,7 @@
                       "text": "分享名片",
                       "size": "xxs",
                       "weight": "bold",
-                      "color": "#1F553C",
+                      "color": "#2B2824",
                       "wrap": true,
                       "align": "center"
                     }
@@ -926,17 +961,17 @@
                   "background": {
                     "type": "linearGradient",
                     "angle": "90deg",
-                    "startColor": "#C7E6D7",
-                    "endColor": "#B7DACA"
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
                   },
                   "cornerRadius": "100px",
                   "flex": 1,
                   "borderWidth": "1px",
-                  "borderColor": "#D0EADE",
+                  "borderColor": "#DAC39D",
                   "action": {
                     "type": "uri",
                     "label": "分享名片",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=jay&src=https%3A%2F%2Fjay.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2500&v=2026-12-29-2500#share=1&c=jay&src=https%3A%2F%2Fjay.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2500"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=jay&src=https%3A%2F%2Fjay.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-31-1600&v=2026-12-31-1600#share=1&c=jay&src=https%3A%2F%2Fjay.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-31-1600"
                   }
                 }
               ],
@@ -949,7 +984,7 @@
         },
         "hero": {
           "type": "image",
-          "url": "https://jay.cardtaiwan.com/img/card4-622334b8.jpg",
+          "url": "https://jay.cardtaiwan.com/img/card4-3bb3742c.jpg",
           "size": "full",
           "aspectRatio": "3:4",
           "aspectMode": "cover",
@@ -965,10 +1000,10 @@
         "size": "mega",
         "styles": {
           "body": {
-            "backgroundColor": "#E4F2EA"
+            "backgroundColor": "#F5F0E6"
           },
           "footer": {
-            "backgroundColor": "#E4F2EA"
+            "backgroundColor": "#F5F0E6"
           }
         },
         "body": {
@@ -977,10 +1012,10 @@
           "contents": [
             {
               "type": "text",
-              "text": "手機・LINE・市話・Email",
+              "text": "木地板有 11 個品牌",
               "size": "xxs",
               "weight": "regular",
-              "color": "#D3E8DC",
+              "color": "#E8DEC9",
               "wrap": false,
               "margin": "none",
               "align": "center",
@@ -989,7 +1024,7 @@
           ],
           "spacing": "none",
           "paddingAll": "0px",
-          "backgroundColor": "#1F553C",
+          "backgroundColor": "#2B2824",
           "height": "26px",
           "justifyContent": "center"
         },
@@ -1017,7 +1052,7 @@
                   "contents": [
                     {
                       "type": "image",
-                      "url": "https://jay.cardtaiwan.com/img/icon-globe-d1.png",
+                      "url": "https://jay.cardtaiwan.com/img/icon-line-d2.png",
                       "size": "20px",
                       "aspectRatio": "1:1",
                       "aspectMode": "cover",
@@ -1025,10 +1060,10 @@
                     },
                     {
                       "type": "text",
-                      "text": "官方網站",
+                      "text": "LINE",
                       "size": "xxs",
                       "weight": "bold",
-                      "color": "#1F553C",
+                      "color": "#2B2824",
                       "wrap": true,
                       "align": "center"
                     }
@@ -1038,56 +1073,16 @@
                   "background": {
                     "type": "linearGradient",
                     "angle": "90deg",
-                    "startColor": "#C7E6D7",
-                    "endColor": "#B7DACA"
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
                   },
                   "cornerRadius": "100px",
                   "flex": 1,
                   "borderWidth": "1px",
-                  "borderColor": "#D0EADE",
+                  "borderColor": "#DAC39D",
                   "action": {
                     "type": "uri",
-                    "label": "官方網站",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=jay&to=official&u=https%3A%2F%2Fwww.wonjia-global.com"
-                  }
-                },
-                {
-                  "type": "box",
-                  "layout": "vertical",
-                  "contents": [
-                    {
-                      "type": "image",
-                      "url": "https://jay.cardtaiwan.com/img/icon-line-d1.png",
-                      "size": "20px",
-                      "aspectRatio": "1:1",
-                      "aspectMode": "cover",
-                      "flex": 0
-                    },
-                    {
-                      "type": "text",
-                      "text": "LINE 諮詢",
-                      "size": "xxs",
-                      "weight": "bold",
-                      "color": "#1F553C",
-                      "wrap": true,
-                      "align": "center"
-                    }
-                  ],
-                  "spacing": "xs",
-                  "paddingAll": "10px",
-                  "background": {
-                    "type": "linearGradient",
-                    "angle": "90deg",
-                    "startColor": "#C7E6D7",
-                    "endColor": "#B7DACA"
-                  },
-                  "cornerRadius": "100px",
-                  "flex": 1,
-                  "borderWidth": "1px",
-                  "borderColor": "#D0EADE",
-                  "action": {
-                    "type": "uri",
-                    "label": "LINE 諮詢",
+                    "label": "LINE",
                     "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=jay&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~%40685lsndf"
                   }
                 },
@@ -1097,7 +1092,47 @@
                   "contents": [
                     {
                       "type": "image",
-                      "url": "https://jay.cardtaiwan.com/img/icon-tel-d1.png",
+                      "url": "https://jay.cardtaiwan.com/img/icon-globe-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "旺家官網",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "旺家官網",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=jay&to=official&u=https%3A%2F%2Fwww.wonjia-global.com"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://jay.cardtaiwan.com/img/icon-tel-d2.png",
                       "size": "20px",
                       "aspectRatio": "1:1",
                       "aspectMode": "cover",
@@ -1108,7 +1143,7 @@
                       "text": "撥打電話",
                       "size": "xxs",
                       "weight": "bold",
-                      "color": "#1F553C",
+                      "color": "#2B2824",
                       "wrap": true,
                       "align": "center"
                     }
@@ -1118,13 +1153,13 @@
                   "background": {
                     "type": "linearGradient",
                     "angle": "90deg",
-                    "startColor": "#C7E6D7",
-                    "endColor": "#B7DACA"
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
                   },
                   "cornerRadius": "100px",
                   "flex": 1,
                   "borderWidth": "1px",
-                  "borderColor": "#D0EADE",
+                  "borderColor": "#DAC39D",
                   "action": {
                     "type": "uri",
                     "label": "撥打電話",
@@ -1144,7 +1179,7 @@
                   "contents": [
                     {
                       "type": "image",
-                      "url": "https://jay.cardtaiwan.com/img/icon-share-d1.png",
+                      "url": "https://jay.cardtaiwan.com/img/icon-share-d2.png",
                       "size": "20px",
                       "aspectRatio": "1:1",
                       "aspectMode": "cover",
@@ -1155,7 +1190,7 @@
                       "text": "分享名片",
                       "size": "xxs",
                       "weight": "bold",
-                      "color": "#1F553C",
+                      "color": "#2B2824",
                       "wrap": true,
                       "align": "center"
                     }
@@ -1165,17 +1200,17 @@
                   "background": {
                     "type": "linearGradient",
                     "angle": "90deg",
-                    "startColor": "#C7E6D7",
-                    "endColor": "#B7DACA"
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
                   },
                   "cornerRadius": "100px",
                   "flex": 1,
                   "borderWidth": "1px",
-                  "borderColor": "#D0EADE",
+                  "borderColor": "#DAC39D",
                   "action": {
                     "type": "uri",
                     "label": "分享名片",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=jay&src=https%3A%2F%2Fjay.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2500&v=2026-12-29-2500#share=1&c=jay&src=https%3A%2F%2Fjay.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2500"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=jay&src=https%3A%2F%2Fjay.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-31-1600&v=2026-12-31-1600#share=1&c=jay&src=https%3A%2F%2Fjay.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-31-1600"
                   }
                 }
               ],
@@ -1188,7 +1223,7 @@
         },
         "hero": {
           "type": "image",
-          "url": "https://jay.cardtaiwan.com/img/card5-987b675f.jpg",
+          "url": "https://jay.cardtaiwan.com/img/card5-fdfbd58a.jpg",
           "size": "full",
           "aspectRatio": "3:4",
           "aspectMode": "cover",
@@ -1204,10 +1239,10 @@
         "size": "mega",
         "styles": {
           "body": {
-            "backgroundColor": "#E4F2EA"
+            "backgroundColor": "#F5F0E6"
           },
           "footer": {
-            "backgroundColor": "#E4F2EA"
+            "backgroundColor": "#F5F0E6"
           }
         },
         "body": {
@@ -1216,10 +1251,10 @@
           "contents": [
             {
               "type": "text",
-              "text": "代理顧家電氣・四大系列",
+              "text": "四大系列，面板材質與色彩可選",
               "size": "xxs",
               "weight": "regular",
-              "color": "#D3E8DC",
+              "color": "#E8DEC9",
               "wrap": false,
               "margin": "none",
               "align": "center",
@@ -1228,7 +1263,7 @@
           ],
           "spacing": "none",
           "paddingAll": "0px",
-          "backgroundColor": "#1F553C",
+          "backgroundColor": "#2B2824",
           "height": "26px",
           "justifyContent": "center"
         },
@@ -1256,7 +1291,7 @@
                   "contents": [
                     {
                       "type": "image",
-                      "url": "https://jay.cardtaiwan.com/img/icon-globe-d1.png",
+                      "url": "https://jay.cardtaiwan.com/img/icon-line-d2.png",
                       "size": "20px",
                       "aspectRatio": "1:1",
                       "aspectMode": "cover",
@@ -1264,10 +1299,10 @@
                     },
                     {
                       "type": "text",
-                      "text": "官方網站",
+                      "text": "LINE",
                       "size": "xxs",
                       "weight": "bold",
-                      "color": "#1F553C",
+                      "color": "#2B2824",
                       "wrap": true,
                       "align": "center"
                     }
@@ -1277,56 +1312,16 @@
                   "background": {
                     "type": "linearGradient",
                     "angle": "90deg",
-                    "startColor": "#C7E6D7",
-                    "endColor": "#B7DACA"
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
                   },
                   "cornerRadius": "100px",
                   "flex": 1,
                   "borderWidth": "1px",
-                  "borderColor": "#D0EADE",
+                  "borderColor": "#DAC39D",
                   "action": {
                     "type": "uri",
-                    "label": "官方網站",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=jay&to=official&u=https%3A%2F%2Fwww.wonjia-global.com"
-                  }
-                },
-                {
-                  "type": "box",
-                  "layout": "vertical",
-                  "contents": [
-                    {
-                      "type": "image",
-                      "url": "https://jay.cardtaiwan.com/img/icon-line-d1.png",
-                      "size": "20px",
-                      "aspectRatio": "1:1",
-                      "aspectMode": "cover",
-                      "flex": 0
-                    },
-                    {
-                      "type": "text",
-                      "text": "LINE 諮詢",
-                      "size": "xxs",
-                      "weight": "bold",
-                      "color": "#1F553C",
-                      "wrap": true,
-                      "align": "center"
-                    }
-                  ],
-                  "spacing": "xs",
-                  "paddingAll": "10px",
-                  "background": {
-                    "type": "linearGradient",
-                    "angle": "90deg",
-                    "startColor": "#C7E6D7",
-                    "endColor": "#B7DACA"
-                  },
-                  "cornerRadius": "100px",
-                  "flex": 1,
-                  "borderWidth": "1px",
-                  "borderColor": "#D0EADE",
-                  "action": {
-                    "type": "uri",
-                    "label": "LINE 諮詢",
+                    "label": "LINE",
                     "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=jay&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~%40685lsndf"
                   }
                 },
@@ -1336,7 +1331,47 @@
                   "contents": [
                     {
                       "type": "image",
-                      "url": "https://jay.cardtaiwan.com/img/icon-tel-d1.png",
+                      "url": "https://jay.cardtaiwan.com/img/icon-globe-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "旺家官網",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "旺家官網",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=jay&to=official&u=https%3A%2F%2Fwww.wonjia-global.com"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://jay.cardtaiwan.com/img/icon-tel-d2.png",
                       "size": "20px",
                       "aspectRatio": "1:1",
                       "aspectMode": "cover",
@@ -1347,7 +1382,7 @@
                       "text": "撥打電話",
                       "size": "xxs",
                       "weight": "bold",
-                      "color": "#1F553C",
+                      "color": "#2B2824",
                       "wrap": true,
                       "align": "center"
                     }
@@ -1357,13 +1392,13 @@
                   "background": {
                     "type": "linearGradient",
                     "angle": "90deg",
-                    "startColor": "#C7E6D7",
-                    "endColor": "#B7DACA"
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
                   },
                   "cornerRadius": "100px",
                   "flex": 1,
                   "borderWidth": "1px",
-                  "borderColor": "#D0EADE",
+                  "borderColor": "#DAC39D",
                   "action": {
                     "type": "uri",
                     "label": "撥打電話",
@@ -1383,7 +1418,7 @@
                   "contents": [
                     {
                       "type": "image",
-                      "url": "https://jay.cardtaiwan.com/img/icon-share-d1.png",
+                      "url": "https://jay.cardtaiwan.com/img/icon-share-d2.png",
                       "size": "20px",
                       "aspectRatio": "1:1",
                       "aspectMode": "cover",
@@ -1394,7 +1429,7 @@
                       "text": "分享名片",
                       "size": "xxs",
                       "weight": "bold",
-                      "color": "#1F553C",
+                      "color": "#2B2824",
                       "wrap": true,
                       "align": "center"
                     }
@@ -1404,17 +1439,17 @@
                   "background": {
                     "type": "linearGradient",
                     "angle": "90deg",
-                    "startColor": "#C7E6D7",
-                    "endColor": "#B7DACA"
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
                   },
                   "cornerRadius": "100px",
                   "flex": 1,
                   "borderWidth": "1px",
-                  "borderColor": "#D0EADE",
+                  "borderColor": "#DAC39D",
                   "action": {
                     "type": "uri",
                     "label": "分享名片",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=jay&src=https%3A%2F%2Fjay.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2500&v=2026-12-29-2500#share=1&c=jay&src=https%3A%2F%2Fjay.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2500"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=jay&src=https%3A%2F%2Fjay.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-31-1600&v=2026-12-31-1600#share=1&c=jay&src=https%3A%2F%2Fjay.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-31-1600"
                   }
                 }
               ],
@@ -1427,7 +1462,7 @@
         },
         "hero": {
           "type": "image",
-          "url": "https://jay.cardtaiwan.com/img/card6-e0ab3d5f.jpg",
+          "url": "https://jay.cardtaiwan.com/img/card6-831cf63c.jpg",
           "size": "full",
           "aspectRatio": "3:4",
           "aspectMode": "cover",
@@ -1443,10 +1478,10 @@
         "size": "mega",
         "styles": {
           "body": {
-            "backgroundColor": "#E4F2EA"
+            "backgroundColor": "#F5F0E6"
           },
           "footer": {
-            "backgroundColor": "#E4F2EA"
+            "backgroundColor": "#F5F0E6"
           }
         },
         "body": {
@@ -1455,10 +1490,10 @@
           "contents": [
             {
               "type": "text",
-              "text": "歡迎來電、加 LINE 詢問",
+              "text": "手機・LINE・Email 都能聯絡",
               "size": "xxs",
               "weight": "regular",
-              "color": "#D3E8DC",
+              "color": "#E8DEC9",
               "wrap": false,
               "margin": "none",
               "align": "center",
@@ -1467,7 +1502,7 @@
           ],
           "spacing": "none",
           "paddingAll": "0px",
-          "backgroundColor": "#1F553C",
+          "backgroundColor": "#2B2824",
           "height": "26px",
           "justifyContent": "center"
         },
@@ -1495,7 +1530,7 @@
                   "contents": [
                     {
                       "type": "image",
-                      "url": "https://jay.cardtaiwan.com/img/icon-globe-d1.png",
+                      "url": "https://jay.cardtaiwan.com/img/icon-line-d2.png",
                       "size": "20px",
                       "aspectRatio": "1:1",
                       "aspectMode": "cover",
@@ -1503,10 +1538,10 @@
                     },
                     {
                       "type": "text",
-                      "text": "官方網站",
+                      "text": "LINE",
                       "size": "xxs",
                       "weight": "bold",
-                      "color": "#1F553C",
+                      "color": "#2B2824",
                       "wrap": true,
                       "align": "center"
                     }
@@ -1516,56 +1551,16 @@
                   "background": {
                     "type": "linearGradient",
                     "angle": "90deg",
-                    "startColor": "#C7E6D7",
-                    "endColor": "#B7DACA"
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
                   },
                   "cornerRadius": "100px",
                   "flex": 1,
                   "borderWidth": "1px",
-                  "borderColor": "#D0EADE",
+                  "borderColor": "#DAC39D",
                   "action": {
                     "type": "uri",
-                    "label": "官方網站",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=jay&to=official&u=https%3A%2F%2Fwww.wonjia-global.com"
-                  }
-                },
-                {
-                  "type": "box",
-                  "layout": "vertical",
-                  "contents": [
-                    {
-                      "type": "image",
-                      "url": "https://jay.cardtaiwan.com/img/icon-line-d1.png",
-                      "size": "20px",
-                      "aspectRatio": "1:1",
-                      "aspectMode": "cover",
-                      "flex": 0
-                    },
-                    {
-                      "type": "text",
-                      "text": "LINE 諮詢",
-                      "size": "xxs",
-                      "weight": "bold",
-                      "color": "#1F553C",
-                      "wrap": true,
-                      "align": "center"
-                    }
-                  ],
-                  "spacing": "xs",
-                  "paddingAll": "10px",
-                  "background": {
-                    "type": "linearGradient",
-                    "angle": "90deg",
-                    "startColor": "#C7E6D7",
-                    "endColor": "#B7DACA"
-                  },
-                  "cornerRadius": "100px",
-                  "flex": 1,
-                  "borderWidth": "1px",
-                  "borderColor": "#D0EADE",
-                  "action": {
-                    "type": "uri",
-                    "label": "LINE 諮詢",
+                    "label": "LINE",
                     "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=jay&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~%40685lsndf"
                   }
                 },
@@ -1575,7 +1570,47 @@
                   "contents": [
                     {
                       "type": "image",
-                      "url": "https://jay.cardtaiwan.com/img/icon-tel-d1.png",
+                      "url": "https://jay.cardtaiwan.com/img/icon-globe-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "旺家官網",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "旺家官網",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=jay&to=official&u=https%3A%2F%2Fwww.wonjia-global.com"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://jay.cardtaiwan.com/img/icon-tel-d2.png",
                       "size": "20px",
                       "aspectRatio": "1:1",
                       "aspectMode": "cover",
@@ -1586,7 +1621,7 @@
                       "text": "撥打電話",
                       "size": "xxs",
                       "weight": "bold",
-                      "color": "#1F553C",
+                      "color": "#2B2824",
                       "wrap": true,
                       "align": "center"
                     }
@@ -1596,13 +1631,13 @@
                   "background": {
                     "type": "linearGradient",
                     "angle": "90deg",
-                    "startColor": "#C7E6D7",
-                    "endColor": "#B7DACA"
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
                   },
                   "cornerRadius": "100px",
                   "flex": 1,
                   "borderWidth": "1px",
-                  "borderColor": "#D0EADE",
+                  "borderColor": "#DAC39D",
                   "action": {
                     "type": "uri",
                     "label": "撥打電話",
@@ -1622,7 +1657,7 @@
                   "contents": [
                     {
                       "type": "image",
-                      "url": "https://jay.cardtaiwan.com/img/icon-share-d1.png",
+                      "url": "https://jay.cardtaiwan.com/img/icon-share-d2.png",
                       "size": "20px",
                       "aspectRatio": "1:1",
                       "aspectMode": "cover",
@@ -1633,7 +1668,7 @@
                       "text": "分享名片",
                       "size": "xxs",
                       "weight": "bold",
-                      "color": "#1F553C",
+                      "color": "#2B2824",
                       "wrap": true,
                       "align": "center"
                     }
@@ -1643,17 +1678,17 @@
                   "background": {
                     "type": "linearGradient",
                     "angle": "90deg",
-                    "startColor": "#C7E6D7",
-                    "endColor": "#B7DACA"
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
                   },
                   "cornerRadius": "100px",
                   "flex": 1,
                   "borderWidth": "1px",
-                  "borderColor": "#D0EADE",
+                  "borderColor": "#DAC39D",
                   "action": {
                     "type": "uri",
                     "label": "分享名片",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=jay&src=https%3A%2F%2Fjay.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2500&v=2026-12-29-2500#share=1&c=jay&src=https%3A%2F%2Fjay.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2500"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=jay&src=https%3A%2F%2Fjay.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-31-1600&v=2026-12-31-1600#share=1&c=jay&src=https%3A%2F%2Fjay.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-31-1600"
                   }
                 }
               ],
@@ -1666,7 +1701,7 @@
         },
         "hero": {
           "type": "image",
-          "url": "https://jay.cardtaiwan.com/img/card7-48e759aa.jpg",
+          "url": "https://jay.cardtaiwan.com/img/card7-6fd5715a.jpg",
           "size": "full",
           "aspectRatio": "3:4",
           "aspectMode": "cover",
